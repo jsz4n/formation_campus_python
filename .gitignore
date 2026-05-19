@@ -1,0 +1,9 @@
+# Environments
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Databases & Reports
+clients.db
+rapport.txt
